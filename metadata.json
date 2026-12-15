@@ -1,0 +1,6 @@
+{
+  "name": "Action Home Outlet",
+  "description": "Maison de vaisselle raffinée, décoration intérieure sculpturale et cosmétique botanique de luxe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
